@@ -5,7 +5,10 @@ Daniel Ruán - A01731921
 Este reporte desarrolla un programa en C que usa OpenMP y realiza el efecto espejo con 20 diferentes imágenes de 2000 pixeles por lado, en la cual se define la repartición de tareas entre los threads.
 
 **Programa en C:**
-El uso de Threads ayudó
+
+El uso de Threads ayudó emplear el paralelismo de tareas en un fuerte modelo de hardware acoplado, lo cual permitió la interacción entre tareas en paralelo (simultáneo), en este caso se trató de la rotación y el cambio de color de las imágenes bmp.
+
+La cantidad de threads se fue probando para obtener la mejor nitidez de las imágenes, si se definía un mayor número de threads se empezaba a distorsionar la ilustración, pero con 3 threads, se realizaba correctamente la paralelización.  
 
 ```C
 #include <stdio.h>
@@ -78,4 +81,6 @@ int main(){
 
 ![example](https://user-images.githubusercontent.com/93226207/200990200-de445aa4-8afb-4a6b-8a1b-bccdd3d02233.png)
 
-La salida de las demás imágenes se adjuntan con el código en la sección <>Code.
+La salida de las demás imágenes se adjuntan junto el código en la sección <>Code.
+
+Esta actividad me ayudó a terminar de entender como está conformada una imagen a lo largo y ancho de sus componentes, los colores que lleva y como se puede manipular a nivel de tareas en C para obtener diferentes resultados usando paralelización.
