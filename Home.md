@@ -5,8 +5,10 @@ Daniel Ruán - A01731921
 Este reporte desarrolla un programa en C que usa OpenMP y realiza el efecto espejo con 20 diferentes imágenes de 2000 pixeles por lado, en la cual se define la repartición de tareas entre los threads.
 
 **Programa en C:**
+El uso de Threads ayudó
 
-`#include <stdio.h>
+```C
+#include <stdio.h>
 #include <stdlib.h>
 #include <omp.h>
 #define quantity 3 //NUM_THREADS
@@ -69,27 +71,11 @@ int main(){
   #pragma omp parallel
   omp_set_num_threads(quantity);
     rotated_img(); //se llama la función
-}`
+}
+```
 
-**Resultados:**
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-10)
-11)
-12)
-13)
-14)
-15)
-16)
-17)
-18)
-19)
-20)
+**Ejemplos de resultados de la ejecución:**
 
+![example](https://user-images.githubusercontent.com/93226207/200990200-de445aa4-8afb-4a6b-8a1b-bccdd3d02233.png)
+
+La salida de las demás imágenes se adjuntan con el código en la sección <>Code.
