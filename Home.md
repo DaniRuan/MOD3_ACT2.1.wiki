@@ -8,7 +8,9 @@ Este reporte desarrolla un programa en C que usa OpenMP y realiza el efecto espe
 
 El uso de Threads ayudó emplear el paralelismo de tareas en un fuerte modelo de hardware acoplado, lo cual permitió la interacción entre tareas en paralelo (simultáneo), en este caso se trató de la rotación y el cambio de color de las imágenes bmp.
 
-La cantidad de threads se fue probando para obtener la mejor nitidez de las imágenes, si se definía un mayor número de threads se empezaba a distorsionar la ilustración, pero con 3 threads, se realizaba correctamente la paralelización.  
+La cantidad de threads se fue probando para obtener la mejor nitidez de las imágenes, si se definía un mayor número de threads se empezaba a distorsionar la ilustración, pero con 3 threads, se realizaba correctamente la paralelización. 
+
+Este programa se introdujo en una función tipo void que no recibe parámetros llamada rotated_img para poder usarse en futuros proyectos.
 
 ```C
 #include <stdio.h>
@@ -84,6 +86,6 @@ int main(){
 ![image](https://user-images.githubusercontent.com/93226207/200996754-6391f03b-e683-4aa0-b0ce-f5d686034ef9.png)![image](https://user-images.githubusercontent.com/93226207/200997129-a05896d6-cfe5-4a0e-85e9-dd2f9f841b9b.png)
 
 
-La entrada y la salida de las demás imágenes (input = bmp#.bmp, output = img_rot#.bmp), se adjuntan junto con el código en la sección <>Code de este repositorio.
+La entrada y la salida de las demás imágenes (input = bmp#.bmp, output = img_rot#.bmp), se adjuntan individualmente junto con el código fuente en la sección <>Code de este repositorio.
 
-Esta actividad me ayudó a terminar de entender como está conformada una imagen a lo largo y ancho de sus componentes, los colores que lleva y como se puede manipular a nivel de tareas en C para obtener diferentes resultados usando paralelización.
+Esta actividad me ayudó a terminar de comprender como está conformada una imagen a lo largo y ancho de sus componentes, los colores que lleva y como se puede manipular a nivel de tareas en C para obtener diferentes resultados usando paralelización.
