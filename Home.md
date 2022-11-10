@@ -77,13 +77,13 @@ int main(){
 }
 ```
 
-**Ejemplos de resultados de la ejecución:**
+**Ejemplos de resultados de la ejecución del programa:**
 
 ![example](https://user-images.githubusercontent.com/93226207/200990200-de445aa4-8afb-4a6b-8a1b-bccdd3d02233.png)
 
 ![image](https://user-images.githubusercontent.com/93226207/200996754-6391f03b-e683-4aa0-b0ce-f5d686034ef9.png)![image](https://user-images.githubusercontent.com/93226207/200997129-a05896d6-cfe5-4a0e-85e9-dd2f9f841b9b.png)
 
 
-La salida de las demás imágenes se adjuntan junto el código en la sección <>Code.
+La entrada y la salida de las demás imágenes (input = bmp#.bmp, output = img_rot#.bmp), se adjuntan junto con el código en la sección <>Code de este repositorio.
 
 Esta actividad me ayudó a terminar de entender como está conformada una imagen a lo largo y ancho de sus componentes, los colores que lleva y como se puede manipular a nivel de tareas en C para obtener diferentes resultados usando paralelización.
