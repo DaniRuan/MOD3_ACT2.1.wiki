@@ -79,6 +79,8 @@ int main(){
 
 **Ejemplos de resultados de la ejecución:**
 
+![image](https://user-images.githubusercontent.com/93226207/200996754-6391f03b-e683-4aa0-b0ce-f5d686034ef9.png)
+
 ![example](https://user-images.githubusercontent.com/93226207/200990200-de445aa4-8afb-4a6b-8a1b-bccdd3d02233.png)
 
 La salida de las demás imágenes se adjuntan junto el código en la sección <>Code.
